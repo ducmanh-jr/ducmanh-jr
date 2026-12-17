@@ -9,7 +9,7 @@
 
 <div>
   <a href="https://github.com/ducmanh-jr">
-      <img src="gif/justjackagain-eye-6662.gif" alt="justjackagain" align="right" width="220">
+      <img src="gif/scene1_banh_mi_on_bai_4x.gif" alt="Doraemon studying" align="right" width="220">
   </a>
 
   <div align="left">
