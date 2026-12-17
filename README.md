@@ -1,6 +1,6 @@
 <!-- Title The Full Name -->
 <p align="center">
-  <a href="#"><img src="https://readme-typing-svg.demolab.com?font=&size=27&pause=1000&color=0096D6&center=true&vCenter=true&repeat=false&width=435&lines=NGUYEN+DUC+MANH"></a>
+  <a href="#"><img src="https://readme-typing-svg.demolab.com?font=&size=27&pause=1000&color=F03B9E&center=true&vCenter=true&repeat=false&width=435&lines=NGUYEN+DUC+MANH"></a>
 </p>
 
 
@@ -21,23 +21,22 @@
 - 📧 **Gmail:** `nguyenducmanh.ducmanhjr@gmail.com`
 - 🐙 **GitHub:** [ducmanh-jr](https://github.com/ducmanh-jr)
 
-  </div>
-  <br clear="both">
-</div>
-
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/pacman-contribution-graph.svg" width="100%">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/pacman-contribution-graph.svg" width="600">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/bomberman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/bomberman-contribution-graph.svg">
-  <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/bomberman-contribution-graph.svg" width="100%">
+  <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/ducmanh-jr/ducmanh-jr/output/bomberman-contribution-graph.svg" width="600">
 </picture>
+
+  </div>
+</div>
 
 <!-- Static Colorful Gradient Line Divider -->
 <br>
